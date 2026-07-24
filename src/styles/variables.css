@@ -1,0 +1,109 @@
+:root {
+  /* Colors */
+  --bg-primary: #070913;
+  --bg-secondary: #0d1127;
+  --bg-tertiary: #161b3d;
+  --bg-glass: rgba(13, 17, 39, 0.6);
+  --bg-glass-hover: rgba(22, 27, 61, 0.7);
+  
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(139, 92, 246, 0.25);
+  --border-glow-cyan: rgba(6, 182, 212, 0.25);
+  
+  --accent-purple: #8b5cf6;
+  --accent-purple-glow: rgba(139, 92, 246, 0.35);
+  --accent-cyan: #06b6d4;
+  --accent-cyan-glow: rgba(6, 182, 212, 0.35);
+  --accent-pink: #ec4899;
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  
+  /* Status Colors */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  
+  /* Fonts */
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Courier New', Courier, monospace;
+
+  /* Shadows (Anti-gravity diffused glow shadows) */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3);
+  
+  --shadow-hover-card: 
+    0 10px 30px rgba(0, 0, 0, 0.45),
+    0 0 20px rgba(139, 92, 246, 0.05);
+    
+  --shadow-float-purple: 
+    0 15px 35px rgba(0, 0, 0, 0.5), 
+    0 0 25px rgba(139, 92, 246, 0.15);
+    
+  --shadow-float-cyan: 
+    0 15px 35px rgba(0, 0, 0, 0.5), 
+    0 0 25px rgba(6, 182, 212, 0.15);
+    
+  --shadow-glow-active: 
+    0 20px 45px rgba(0, 0, 0, 0.6), 
+    0 0 35px rgba(139, 92, 246, 0.25),
+    0 0 60px rgba(6, 182, 212, 0.15);
+}
+
+/* Float Animations for Weightless Aesthetic */
+@keyframes float-gentle {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes float-medium {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes float-subtle {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.25), 0 0 10px rgba(6, 182, 212, 0.15);
+  }
+}
+
+.float-1 {
+  animation: float-gentle 6s ease-in-out infinite;
+}
+
+.float-2 {
+  animation: float-medium 7.5s ease-in-out infinite;
+}
+
+.float-3 {
+  animation: float-subtle 5s ease-in-out infinite;
+}
